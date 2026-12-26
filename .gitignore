@@ -1,0 +1,6 @@
+modele_fusionne/
+checkpoints/
+*.safetensors
+*.bin
+.ipynb_checkpoints/
+.venv/
